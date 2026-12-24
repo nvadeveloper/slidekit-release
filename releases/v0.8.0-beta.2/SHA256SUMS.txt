@@ -1,0 +1,4 @@
+ba778d0782b6aeea841341cc81d0651bf57cbcd943b948b0d47797d9b11a53e4  Slidekit-0.8.0-beta.2-ffmpeg-source.tar.gz
+b6e244e9578c6d5802c4b43470abc278ad1ab97fc17917a95e506b6dbc0ef4c4  Slidekit-0.8.0-beta.2-mac-arm64.dmg
+33e4d48bbce2ae55d0c935d5307440d9138753c9ca153362e142dd8c539e30a1  Slidekit-0.8.0-beta.2-mac-x64.dmg
+f76903efee3ede9060e8004916e58bb16a6382bca11ec5aa8492cd5e817132ac  Slidekit-0.8.0-beta.2-win-x64.exe
